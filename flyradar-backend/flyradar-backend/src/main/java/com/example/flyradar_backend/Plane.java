@@ -21,7 +21,7 @@ public class Plane {
         attack = randomGenerate.nextInt(1000);
         pos_x = randomGenerate.nextInt(100);
         pos_y = randomGenerate.nextInt(100);
-        vel = 10;
+        vel = 1;
         dir = 0; 
         id = ID;
         
